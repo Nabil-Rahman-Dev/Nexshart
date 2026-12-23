@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NexShaRT</string>
+    <string name="app_tagline">Ultra-Fast Offline File Transfer</string>
+    <string name="app_developer">Nabil Rahman</string>
+    <string name="app_brand">NexBrand</string>
+    <string name="app_copyright">© 2026 Nabil Rahman. All Rights Reserved.</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_transfer">Transfer</string>
+    <string name="nav_devices">Devices</string>
+    <string name="nav_files">Files</string>
+    <string name="nav_settings">Settings</string>
+
+    <string name="action_send">Send</string>
+    <string name="action_receive">Receive</string>
+    <string name="action_scan_qr">Scan QR</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_done">Done</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_pair">Pair</string>
+    <string name="action_trust">Trust Device</string>
+    <string name="action_untrust">Remove Trust</string>
+    <string name="action_share">Share</string>
+    <string name="action_allow">Allow Transfer</string>
+    <string name="action_decline">Decline</string>
+    <string name="action_benchmark">Run Benchmark</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_next">Next</string>
+    <string name="action_get_started">Get Started</string>
+
+    <string name="notif_channel_id">nexshart_transfers</string>
+    <string name="notif_channel_name">File Transfers</string>
+    <string name="notif_channel_desc">Shows live progress and controls for active offline NexShaRT file transfers.</string>
+    <string name="notif_title_idle">NexShaRT Receiver Ready</string>
+    <string name="notif_title_sending">Sending via NSTE</string>
+    <string name="notif_title_receiving">Receiving via NSTE</string>
+    <string name="notif_title_paused">Transfer Paused</string>
+
+    <string name="offline_badge">100% OFFLINE • ZERO CLOUD</string>
+    <string name="error_invalid_path">Blocked unsafe filename or path traversal attempt.</string>
+    <string name="error_insufficient_storage">Insufficient storage available for this transfer.</string>
+    <string name="error_hash_mismatch">Integrity check failed: SHA-256 hash mismatch detected.</string>
+    <string name="error_session_expired">Pairing session has expired. Generate a new QR code.</string>
+    <string name="error_permission_denied">Required nearby permission was denied.</string>
+</resources>
